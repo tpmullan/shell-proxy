@@ -1,8 +1,8 @@
 cask "shell-proxy" do
-  version "0.14.5"
-  sha256 "871f06d0a6c64c9c5f79087786a9bb136e3b02b963642faef5e03b4eb450036f"
+  version "0.14.7"
+  sha256 "620a9d519f5dbe3f4b584f5725c40f8e377373a622ad18552c3304e41335e051"
 
-  url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.5/Shell-Proxy-0.14.5-macos-arm64.tar.gz"
+  url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.7/Shell-Proxy-0.14.7-macos-arm64.tar.gz"
   name "Shell Proxy"
   desc "SSH and Mosh terminal app"
   homepage "https://github.com/tpmullan/shell-proxy"
