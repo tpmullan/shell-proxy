@@ -8,22 +8,22 @@ class ShellProxyAgent < Formula
   on_macos do
     on_arm do
       url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.7/shell-proxy-agent-macos-arm64"
-      sha256 "5d1c2d72dc6e6c2a5e92d488bd3a34089b05d918c67eb1db13038a374355decb"
+      sha256 "651d05a2fd82fd6d4e993fbd3de9a167f2502e0bce2986dce9996fb07f6ddfa7"
     end
     on_intel do
       url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.7/shell-proxy-agent-macos-amd64"
-      sha256 "6970df00bc03b6f66a4e0327b0360e454bebaa52656b924a5335e22f7a040938"
+      sha256 "9b02654a4cd75d681706cf55417d6adb9010c6808021440a2950ebfae37f8cb3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.7/shell-proxy-agent-linux-arm64"
-      sha256 "dc7e7b1e8d60aa9e80a73f235b001e55c8d02f81b03372e7a5643cc8b3c643a2"
+      sha256 "e3c9b14550af13b57dcf79cbd6409897381f98da090a6170386d518334ceb4ab"
     end
     on_intel do
       url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.7/shell-proxy-agent-linux-amd64"
-      sha256 "7bbdc201de144ab9b7758ba8c8ba4ba87e1e3e9389aefd230546f5fd61e36b3e"
+      sha256 "febc909365b6a89114af144b594b3d1aa55eaa269842178dc819666e6ee8b140"
     end
   end
 

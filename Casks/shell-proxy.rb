@@ -1,6 +1,6 @@
 cask "shell-proxy" do
   version "0.14.7"
-  sha256 "620a9d519f5dbe3f4b584f5725c40f8e377373a622ad18552c3304e41335e051"
+  sha256 "c4fc2c7597c9e5f8f25ee3f643bf0ed0235bc6191182188bd44c9aeed4c4e5b2"
 
   url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.7/Shell-Proxy-0.14.7-macos-arm64.tar.gz"
   name "Shell Proxy"
