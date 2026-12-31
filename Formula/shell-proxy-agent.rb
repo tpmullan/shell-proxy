@@ -3,27 +3,27 @@
 class ShellProxyAgent < Formula
   desc "Shell Proxy agent: reverse SSH tunnels and the jump ProxyCommand"
   homepage "https://github.com/tpmullan/shell-proxy"
-  version "0.14.19"
+  version "0.14.20"
 
   on_macos do
     on_arm do
-      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.19/shell-proxy-agent-macos-arm64"
-      sha256 "4cb4555cb994ccfbf516eda3e231e0c5e1546ac42c2f7c2d88b32819dbeb000f"
+      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.20/shell-proxy-agent-macos-arm64"
+      sha256 "ffd47b9bdeb50cc1d6dccfada14858eed08ccc4f564bddcf26cc0ac25279d118"
     end
     on_intel do
-      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.19/shell-proxy-agent-macos-amd64"
-      sha256 "e7bb528bd74ed47f942d7bfbc7ba47c24be59602513296fc75735a43219faee9"
+      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.20/shell-proxy-agent-macos-amd64"
+      sha256 "59c9f241f29a52d8f682961729cac1ef02d45636d2fe66f1430a23971d770c0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.19/shell-proxy-agent-linux-arm64"
-      sha256 "c2f90c057b045eea05eeab56ad06c289a47530dd95e6000db2b1ccae366c613d"
+      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.20/shell-proxy-agent-linux-arm64"
+      sha256 "9f5df7eb16a9f33644b667724e2a42f83da58ec0d9bba29968028b09cc532ae0"
     end
     on_intel do
-      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.19/shell-proxy-agent-linux-amd64"
-      sha256 "afefb4c9ed8681652f893d0d847b9e4ffe4175bab3442d35e26185043b39fe71"
+      url "https://github.com/tpmullan/shell-proxy/releases/download/v0.14.20/shell-proxy-agent-linux-amd64"
+      sha256 "32a07d5bfab1460dd74a3b03c0108d62e5a868348b62ee5df45d7513b0c63755"
     end
   end
 
